@@ -86,11 +86,18 @@ Today I lead the Backend Platform team at **Bavio Interactive**. The team owns t
 
 </details>
 
-### 🧪 Side projects
+### 🏢 Key projects
 
-- [**chessai-servers**](https://github.com/NitinSharma649/chessai-servers) · [**chessai-server**](https://github.com/NitinSharma649/chessai-server): multiplayer chess with an AI opponent (TypeScript / Node.js)
-- [**laravel-docker**](https://github.com/NitinSharma649/laravel-docker): Dockerised Laravel development setup
-- [**dynamodb-table-migration**](https://github.com/NitinSharma649/dynamodb-table-migration): scripts for migrating AWS DynamoDB tables
+| Project | What I did | Stack |
+|---|---|---|
+| **Multi-cluster Kubernetes platform** | Moved services onto Kubernetes across multiple clusters, with ML-based cluster allocation, multi-arch builds and zero-downtime deployments | Kubernetes · Docker · AWS |
+| **One-click infrastructure provisioning** | Built Terraform automation that provisions the whole system in one click | Terraform · AWS (EC2, ECS, ECR, ALB) |
+| **Backend platform redesign** | Led a full backend redesign with security, scalability and maintainability designed in | Node.js · TypeScript · Microservices |
+| **Back-office platform** | Built a new back-office platform from scratch and broke the monolith into REST APIs and microservices | Laravel · PHP · MySQL |
+| **Internal service frameworks** | Built internal frameworks that give every team one standard way to build services | Node.js · TypeScript |
+| **Poker odds calculation service** | Built a real-time poker odds calculation service | gRPC · Node.js |
+| **Emergency API migration** | After a security incident, migrated the API layer to Lumen in about 15 days | Lumen · PHP |
+| **Engineering workflow** | Replaced a broken Git setup with a structured workflow and CI/CD | Git · Bitbucket Pipelines |
 
 ### 🎓 Education
 
